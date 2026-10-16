@@ -19,7 +19,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "Memory - Utilization",
+              "name": "Utilization - Memory",
               "description": "Aggregated physical memory utilization across all cluster nodes as a percentage of allocatable memory. Threshold: <70% green (healthy), 80-90% yellow (monitor), >90% red (critical).\n\nAnswers: What is the overall cluster memory utilization?"
             },
             "links": [
@@ -79,7 +79,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "Memory - Pressure (PSI) - max",
+              "name": "Pressure (PSI) - max - Memory",
               "description": "Maximum Memory Pressure Stall Information (PSI) across all nodes. Shows the fraction of time tasks are waiting for memory to complete. Threshold: >10% moderate, >30% severe.\n\nAnswers: What is the maximum memory pressure across nodes?"
             },
             "links": [
@@ -139,7 +139,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "Memory - Pressure Imbalance",
+              "name": "Pressure Imbalance - Memory",
               "description": "80th percentile of percentage point distance from mean memory pressure. Shows the spread: 80% of nodes are within this many percentage points of the mean. Threshold: <11% green (healthy balanced), 11-22% yellow (unhealthy balance), 22-33% orange (severely unbalanced), >33% red (critically unbalanced).\n\nAnswers: Within what percentage point band are 80% of nodes?"
             },
             "links": [
@@ -203,7 +203,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "Memory - Virtual Commitment",
+              "name": "Virtual Commitment - Memory",
               "description": "Total committed virtual memory as a percentage of allocatable physical memory. Threshold: <150% green (acceptable), 150-175% yellow (monitor VM usage), >175% red (high overcommitment risk).\n\nAnswers: Is the cluster overcommitting virtual memory?"
             },
             "links": [
@@ -263,7 +263,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "CPU - Utilization",
+              "name": "Utilization - CPU",
               "description": "Percentage of cluster CPU capacity currently in use by workloads. Threshold: <70% green (healthy capacity), 70-85% yellow (monitor usage), >85% red (high utilization).\n\nAnswers: How much of the cluster's CPU is being used?"
             },
             "links": [
@@ -323,7 +323,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "CPU - Pressure (PSI) - max",
+              "name": "Pressure (PSI) - max - CPU",
               "description": "Maximum CPU Pressure Stall Information (PSI) across all nodes. Shows the fraction of time tasks are waiting for CPU. Threshold: <10% green (healthy), 10-30% yellow (moderate pressure), >30% red (high contention).\n\nAnswers: What is the worst-case CPU pressure in the cluster?"
             },
             "links": [
@@ -383,7 +383,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "CPU - Pressure Imbalance",
+              "name": "Pressure Imbalance - CPU",
               "description": "80th percentile of percentage point distance from mean CPU pressure. Shows the spread: 80% of nodes are within this many percentage points of the mean. Threshold: <11% green (healthy balanced), 11-22% yellow (unhealthy balance), 22-33% orange (severely unbalanced), >33% red (critically unbalanced).\n\nAnswers: Within what percentage point band are 80% of nodes?"
             },
             "links": [
@@ -447,7 +447,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "CPU - Virtual Commitment",
+              "name": "Virtual Commitment - CPU",
               "description": "Total virtual CPUs assigned to VMs as a percentage of physical CPU capacity. Threshold: <150% green (acceptable), 150-175% yellow (monitor VM usage), >175% red (high overcommit risk).\n\nAnswers: Is the cluster overcommitting virtual CPUs?"
             },
             "links": [
@@ -507,7 +507,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "I/O - Utilization",
+              "name": "Utilization - I/O",
               "description": "Cluster-wide storage device busy time as a percentage. Shows the fraction of wall-clock time when at least one I/O request was in flight. Threshold: <70% green (healthy capacity), 70-85% yellow (monitor usage), >85% red (high utilization).\n\nAnswers: How busy are the storage devices?"
             },
             "links": [
@@ -567,7 +567,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "I/O - Pressure (PSI) - max",
+              "name": "Pressure (PSI) - max - I/O",
               "description": "Maximum I/O Pressure Stall Information (PSI) across all nodes. Shows the fraction of time tasks are waiting for I/O to complete. Threshold: >10% moderate, >30% severe.\n\nAnswers: How much time are tasks waiting for I/O?"
             },
             "links": [
@@ -627,7 +627,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "I/O - Pressure Imbalance",
+              "name": "Pressure Imbalance - I/O",
               "description": "80th percentile of percentage point distance from mean I/O pressure. Shows the spread: 80% of nodes are within this many percentage points of the mean. Threshold: <11% green (healthy balanced), 11-22% yellow (unhealthy balance), 22-33% orange (severely unbalanced), >33% red (critically unbalanced).\n\nAnswers: Within what percentage point band are 80% of nodes?"
             },
             "links": [
@@ -691,7 +691,7 @@
           "kind": "Panel",
           "spec": {
             "display": {
-              "name": "I/O - Latency (p95)",
+              "name": "Latency (p95) - I/O",
               "description": "Storage I/O p95 latency percentile. 95% of operations complete within this time. Threshold: <30ms green, 30-60ms yellow, >60ms red.\n\nAnswers: What is the current storage p95 latency?"
             },
             "links": [
