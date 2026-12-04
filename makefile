@@ -43,6 +43,9 @@ apply-perses: FORCE $(jsons)
 	
 	for D in dashboards/*.json ; do (set -ex ; percli apply -f $$D || exit 1 ) ; done
 
+apply-perses-scratch: apply-perses
+	for D in dashboards/scratch/*.json ; do (set -ex ; percli apply -f $$D || exit 1 ) ; done
+
 docs: 04-dash-memory-summary.json.in 04-dash-memory-details.json.in
 	cp documentation.md.in documentation.md
 	cat $< | jq -re '[ .spec.panels[].spec.display ] | sort_by(.name) | .[] | "### " + .name + "\n" + (.description // "None") + "\n"' >> documentation.md
